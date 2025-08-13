@@ -18,7 +18,6 @@ struct ContentView: View {
             Text("Hello, world!")
         }
         .padding()
-        .background(Color.gray.opacity(0.2))
     }
 }
 
